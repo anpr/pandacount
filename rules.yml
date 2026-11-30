@@ -59,6 +59,8 @@
   match:
     purpose:
     - Eventim AG
+    party:
+    - CTS Eventim
 - category: freizeit
   match:
     party:
@@ -123,6 +125,7 @@
   match:
     party:
     - Debeka Kranken-Versicherung-Verein a.G
+    - Debeka Kranken
 - category: gesundheit::vorleistung
   match:
     party:
@@ -520,6 +523,7 @@
   match:
     party:
     - INES BORNEMANN
+    - Dorota Zawislak
 - category: wohnen::rate
   match:
     purpose:
@@ -542,7 +546,7 @@
     merchant: ["gravis gmbh"]
 - category: freizeit::restaurant
   match:
-    merchant: ["prince of punjab", "wolt wolt"]
+    merchant: ["prince of punjab", "wolt"]
     purpose: ["Cafe LaMa"]
 - category: mobilitaet::fliegen
   match:
@@ -859,6 +863,7 @@
 - category: mobilitaet::auto
   match:
     merchant: ["aral tankstelle", "score-sb", "bundeskasse do kiel"]
+    purpose: ["Kfz-Steuer fuer"]
 - category: mobilitaet::fliegen
   match:
     merchant: ["wizz air"]
@@ -928,3 +933,100 @@
 - category: freizeit::buch
   match:
     merchant: ["buchbox"]
+- category: sparen::scalable
+  match:
+    party: ["Scalable Capital Bank"]
+- category: einnahmen::steuererstattung
+  match:
+    party: ["Berliner Finanzaemter"]
+- category: freizeit::sport
+  match:
+    merchant: ["smile x interco", "fitness first interco"]
+- category: kinder::schule-kita
+  match:
+    party: ["Kerstin Hylla"]
+- category: freizeit::media
+  match:
+    merchant: ["spotify", "netflix", "blizzard"]
+- category: gesundheit::vorleistung
+  match:
+    party: ["Susanne Dr. Claus"]
+- category: gesundheit::pkv-andreas
+  match:
+    party: ["ALTE OLDENBURGER"]
+- category: freizeit::restaurant
+  match:
+    merchant: ["good friends"]
+    party: ["Irena Bogacev"]
+- category: freizeit::restaurant
+  match:
+    party: ["Niklas Benjamin Klonek"]
+  amount_max: 0
+- category: gesundheit::vorleistung
+  match:
+    party: ["Lungenpraxis Hohenzo", "IMD Institut fuer Medizinische Diagnostik", "MVZ Berlin",
+            "Dr.M.Kalus", "Dr. Monika Kalus", "Zahnaerztliche Abrechnung"]
+- category: mobilitaet::fliegen
+  match:
+    merchant: ["bravonext"]
+- category: persoenlich::kleidung
+  match:
+    merchant: ["jp boden"]
+- category: wohnen::moebel
+  match:
+    purpose: ["Nordic Nest AB"]
+- category: freizeit::media
+  match:
+    purpose: ["Verlag Der Tagesspiegel"]
+- category: freizeit::restaurant
+  match:
+    merchant: ["mathe-cafe"]
+- category: freizeit::restaurant
+  match:
+    merchant: ["restaurant pri", "vanille & marille", "cozy asian kitchen", "cafe am neue", "gastrio", "kegusto",
+               "brammibals", "marche movenpick"]
+- category: freizeit
+  match:
+    merchant: ["il kino", "kino odeon"]
+- category: gesundheit::vorleistung
+  match:
+    party: ["Uwe Dr. Kraffel"]
+- category: wohnen::internet
+  match:
+    party: ["Avernis Communications"]
+- category: arbeit::andreas
+  match:
+    merchant: ["jetbrains"]
+- category: mobilitaet::faehre
+  match:
+    merchant: ["openferry", "ferryhopper"]
+- category: persoenlich::blumen
+  match:
+    merchant: ["blumenlotte"]
+- category: freizeit::sport
+  match:
+    merchant: ["tradeinn"]
+- category: einkaufen
+  match:
+    merchant: ["koro handels"]
+- category: persoenlich::kleidung
+  match:
+    merchant: [h&m de, schuhaus voss, armedangels, adidas ag, peek & cloppenburg, hollister, deichmann, lingerie & meer]
+- category: wohnen::haushalt
+  match:
+    merchant: [hellweg]
+- category: persoenlich::geschenke
+  match:
+    merchant: [saal digital, digitalprintgroup]
+- category: mobilitaet::auto
+  match:
+    merchant: [nordoel]
+- category: freizeit::restaurant
+  match:
+    merchant: [infinity bar, ls tianfu, mitho cha]
+- category: gesundheit
+  match:
+    merchant: [reisepraxis]
+- category: persoenlich::software
+  match:
+    party: ["Dropbox"]
