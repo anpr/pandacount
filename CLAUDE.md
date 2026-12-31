@@ -12,6 +12,11 @@ This is a personal finance management tool called "pandacount" that processes ba
 categorization, taxonomy, and reporting — it applies to both humans and agents. In case of conflicts
 between this file and the spec, the spec wins.
 
+Design specs in `docs/superpowers/specs/` are single self-contained HTML files (light/dark, no external
+assets) for humans and agents alike. Keep every decision, invariant and open point in them, so that no
+separate Markdown version is needed: when one replaces a Markdown spec, delete the Markdown file. Reference
+each new spec from this file or the relevant skill.
+
 ## Core Architecture
 
 - **Main script**: `panda.py` - CLI tool built with Typer for importing and categorizing bank transactions
